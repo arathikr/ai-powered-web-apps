@@ -1,16 +1,18 @@
 {
-  "name": "ai-powered-web-apps",
-  "module": "index.ts",
-  "type": "module",
-  "private": true,
-  "scripts": {
-    "dev": "bun run index.ts"
-  },
-  "devDependencies": {
-    "@types/bun": "latest",
-    "concurrently": "9.2.0"
-  },
-  "workspaces": [
-    "packages/*"
-  ]
+   "name": "ai-powered-web-apps",
+   "module": "index.ts",
+   "type": "module",
+   "private": true,
+   "scripts": {
+      "dev": "bun run index.ts",
+      "format": "bun ./node_modules/prettier/bin/prettier.cjs --write ."
+   },
+   "devDependencies": {
+      "@types/bun": "latest",
+      "concurrently": "9.2.0",
+      "prettier": "^3.10.3"
+   },
+   "workspaces": [
+      "packages/*"
+   ]
 }
