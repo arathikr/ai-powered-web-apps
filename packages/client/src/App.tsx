@@ -10,7 +10,7 @@ function App() {
   }, []);
   return (
     <>
-      <h2>{message}</h2>
+      <p className="font-bold p-4 text-3xl">{message}</p>
     </>
   );
 }
